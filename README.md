@@ -1,4 +1,4 @@
-#  Multi-Cloud Architecture Recommender (RAG-based AI System)
+# Multi-Cloud Architecture Recommender (RAG-based AI System)
 
 An AI-powered cloud architecture recommendation system that analyzes application workload requirements and recommends the best-fit cloud provider across **AWS, Azure, and GCP**.
 
@@ -56,7 +56,7 @@ The platform uses **Retrieval-Augmented Generation (RAG)** to retrieve relevant 
 ## Project Structure
 
 ```text
-rag-recommendation-engine/
+multi-cloud-architecture-recommender/
 │
 ├── .env.example
 ├── .gitignore
