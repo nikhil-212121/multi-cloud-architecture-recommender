@@ -1,4 +1,4 @@
-# CloudArch AI: Multi-Cloud Architecture Recommender
+#  Multi-Cloud Architecture Recommender (RAG-based AI System)
 
 An AI-powered cloud architecture recommendation system that analyzes application workload requirements and recommends the best-fit cloud provider across **AWS, Azure, and GCP**.
 
@@ -144,8 +144,8 @@ rag-recommendation-engine/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/nikhil-212121/rag-recommendation-engine.git
-cd rag-recommendation-engine/rag-project
+git clone https://github.com/nikhil-212121/multi-cloud-architecture-recommender.git
+cd multi-cloud-architecture-recommender/rag-project
 ```
 
 ### 2. Create and Activate a Virtual Environment
