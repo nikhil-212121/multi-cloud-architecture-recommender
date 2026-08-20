@@ -1,0 +1,27 @@
+# Secrets
+.env
+**/.env
+
+# Virtual environments
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Generated ChromaDB vector database
+data/chroma_db/
+**/data/chroma_db/
+
+# IDE / operating system files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
